@@ -1,7 +1,21 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "Newest first. Durable catalog in archive/captures.jsonl. archive_url points at Wayback.",
   "items": [
+    {
+      "date": "2026-11-30",
+      "title": "W.D. Tex.: Judge Denies Texas Preliminary Injunction Over Wire Cutting - immigration-analytics.com",
+      "source": "immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU01yUnQyLXI0eFBzS2MwNE0wNFFTQUR0eWZqRVhSd19TU05LVTVOSXZLS3lJN3Rjb2NqbWUzVV95dGkzaEpvNV9ZQl8xSi1JS3FqRWlVVHZhc1lBN0NzdWNCbml1UGRQWVpVTUhtVlpzcERXRFNjTS1lUUludXBNMTBfOWFqWGtPUlN0QW5tTzdmYm13QnBmR2ZuWmZ1OV9uQTlFLURZcFZxQQ?oc=5",
+      "summary": "W.D. Tex.: Judge Denies Texas Preliminary Injunction Over Wire Cutting immigration-analytics.com",
+      "area": "Rulings",
+      "county": "Statewide",
+      "region": "Statewide",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiqgFBVV95cUxOU01yUnQyLXI0eFBzS2MwNE0wNFFTQUR0eWZqRVhSd19TU05LVTVOSXZLS3lJN3Rjb2NqbWUzVV95dGkzaEpvNV9ZQl8xSi1JS3FqRWlVVHZhc1lBN0NzdWNCbml1UGRQWVpVTUhtVlpzcERXRFNjTS1lUUludXBNMTBfOWFqWGtPUlN0QW5tTzdmYm13QnBmR2ZuWmZ1OV9uQTlFLURZcFZxQQ%3Foc%3D5"
+    },
     {
       "date": "2026-11-29",
       "title": "The ICC came up short in vetting judicial candidates, AP reporting finds",
