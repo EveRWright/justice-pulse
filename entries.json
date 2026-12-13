@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "note": "Newest first. Durable catalog in archive/captures.jsonl. archive_url points at Wayback.",
   "items": [
     {
@@ -127,6 +127,48 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiigJBVV95cUxNcjZjazNOSmxWTzF6WmNOcFhheTZhbmMwR3RwQTN6SjhneThQTXY3TTlHbG1hemd6VU5uLW5haGNHQmJsYnd5MmRwSVdPbzQzZmFIcXV5bWNNR2FxMXFEVngzNGRnbFhZYm1MMHdaOEpuV0M2R25FS1htLXgzcXRTQVhxZlUwR29GeWpUNDVKUF9sVDhoVHpqZjlOdmdjVDhkbDk2YW5yRmFvVHBFdUo2M1E3bUJaaTlqVEFDa2RySzNOaGZJWjI1UjJBY2xuSUhobTVxQUFJS0drYi12VGxRN0owWjExR0N3OFhVcEppandHNXhrUHkxQkxrREUyMWV3X2I1RzlYQUZ3Zw%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Texas Supreme Court Sides with United Methodist Church Against Congregations Trying to Leave Denomination",
+      "source": "The Western Journal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmR1bkZnM0xpWVQyT3FyVFJCbm5zZ1JmUlpkWkVQTjhZVVJkRGpWTzRwRV85a2JyXzZyaXBFbUpPYkJQMnJJRGIycEJ1Z3JPa0ljR2pYQ1o3OWdKWG1wUF9WTGRMa1c2ZzZHSDFZTzZrejBpNGxOa2NLRjhCbHlvM0xkZmN2OGpzak1yd1BXVUoyVEtLYTlva1Q1MGwzQzRxWEhhNEM0OEdYOTBOSG1tV2J6N3l6MEMxeEZfeDBR?oc=5",
+      "summary": "Texas Supreme Court Sides with United Methodist Church Against Congregations Trying to Leave Denomination The Western Journal",
+      "area": "Appellate",
+      "county": "Statewide",
+      "region": "Statewide",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMivgFBVV95cUxPRmR1bkZnM0xpWVQyT3FyVFJCbm5zZ1JmUlpkWkVQTjhZVVJkRGpWTzRwRV85a2JyXzZyaXBFbUpPYkJQMnJJRGIycEJ1Z3JPa0ljR2pYQ1o3OWdKWG1wUF9WTGRMa1c2ZzZHSDFZTzZrejBpNGxOa2NLRjhCbHlvM0xkZmN2OGpzak1yd1BXVUoyVEtLYTlva1Q1MGwzQzRxWEhhNEM0OEdYOTBOSG1tV2J6N3l6MEMxeEZfeDBR%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "El Paso County Judge Wrongly Softened Menacing Charge, Appeals Court Rules",
+      "source": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3NIcm52TkY1Y1BIS216SEVLcGJuZ0RESU1ZSDVUd0VjNGN1NDVWR21JWGdNMXVna1RFWUFfeEFOWjZ3eVc0SXdhY2pQZjJFNS1ycE5QX2tYaUdHaHk4QzZoNG9UdG50TE5wdFJIU1NyUFdmNnh4Zl9ZWEZwMXdtMGloYWZ5cVN2WEhUMklDU2FJb1dSM2hwdjJrQXBhR1FWaWlMS0Vn?oc=5",
+      "summary": "El Paso County Judge Wrongly Softened Menacing Charge, Appeals Court Rules Hoodline",
+      "area": "Courts",
+      "county": "El Paso",
+      "region": "West Texas / Border",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMipgFBVV95cUxOX3NIcm52TkY1Y1BIS216SEVLcGJuZ0RESU1ZSDVUd0VjNGN1NDVWR21JWGdNMXVna1RFWUFfeEFOWjZ3eVc0SXdhY2pQZjJFNS1ycE5QX2tYaUdHaHk4QzZoNG9UdG50TE5wdFJIU1NyUFdmNnh4Zl9ZWEZwMXdtMGloYWZ5cVN2WEhUMklDU2FJb1dSM2hwdjJrQXBhR1FWaWlMS0Vn%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias - San Antonio Express-News",
+      "source": "San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFpNNHMwVl9lYVpJdnl6M3NQWUVQNmUzWm5QSFZiYlRBckp4blUzRmYyRFBTZHFTWlBSYVVkbGZlSlBpem4zYTE3Wnp4V3J1VHJPUTZIazlVc053ZkJrSGxZZzRBQ3pBN2tVTjc5cmNVbnI1ajZpaDFGaVRmVGtMTUJVZFh4U19ZMFJJdUtvWU9wU01lc1B0aVN3X013dw?oc=5",
+      "summary": "Boston bomber’s death sentence stands after judge finds no disqualifying juror bias San Antonio Express-News",
+      "area": "Courts",
+      "county": "Bexar",
+      "region": "San Antonio",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMingFBVV95cUxOVFpNNHMwVl9lYVpJdnl6M3NQWUVQNmUzWm5QSFZiYlRBckp4blUzRmYyRFBTZHFTWlBSYVVkbGZlSlBpem4zYTE3Wnp4V3J1VHJPUTZIazlVc053ZkJrSGxZZzRBQ3pBN2tVTjc5cmNVbnI1ajZpaDFGaVRmVGtMTUJVZFh4U19ZMFJJdUtvWU9wU01lc1B0aVN3X013dw%3Foc%3D5"
     },
     {
       "date": "2026-12-11",
@@ -547,6 +589,20 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMirgJBVV95cUxNQXpkQi1zcWpHX1JhUkNKSDZDNTlnVFhnSzRyMWJaQTlQZWZsUEsySXpzeVNqc0ZiVWhwT3JsdXN4dUdsV3Z4SG8wc2JlWXVTOFdyRW9iUEdmNVNKdUV2dllZNmdHXzI3RXVQSzd1eHhGQ1VHc1lnT0FfMkFyQzdFVXMxYmhWMl8yREdXdWlCbnlCSDUtczNTLUhpYk1sSFlwNTE4TU40cVhMNTQyWFJHc0ZXS2dTb2pKN2czSVpnX2RtSmhsM3NMdWg4ZU16TWp0aGM4bUhWZi1FaEt3emZ2RDBLMk1SSUhIX0dMcGpyazZDTnZrY2N1ckQ4UHFmVF9PejZyVkNLWFkyYzNtaVM3djJCalFYMjlBSDhjMTZiYy1kcDJGVzBfWVluQVYwdw%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Texas Supreme Court: Trial Court Lacked Plenary Power To Modify Fee Award",
+      "source": "Mealey's",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOEwwSGFxdTFVVGhVc0Zyd0NweHc3eUNnM09xLW1ITXV0cGZGNms4LUQ1V004Zmdib3pNQXpjQlFSQlJaR3MwMXQ1dHBQcURYTVd0ZGU0Nm8ySjRkS29RYUFfd1lZVjR3MVNJLTk0VThWZFBGOVRheVh4T2NxRnVabllpY3Z3OEpXRzB4OFNUWGc5UWNyc3gwa2Z1WFVNZUdVWXZUbV9iVE5YV2JWaGNSdWlmVjBERktYa0pNNjBIc2dFTEh5NlVEdVZtcmJJZHd1cEFYc1lxeF9BQ1HSAWJBVV95cUxORk1Wam0yX2VKVHRYR1dsaHZ2N09xS1BJNmF6SlRNQnBrQmJoOHVTQThEU0pWalE0NnRMNWdVM3lUMVV0NEsyb0VaZTVvaC1JSGpxZGZpZEJ4ZVdQWnhDTlB1UQ?oc=5",
+      "summary": "Texas Supreme Court: Trial Court Lacked Plenary Power To Modify Fee Award Mealey's",
+      "area": "Appellate",
+      "county": "Statewide",
+      "region": "Statewide",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi2wFBVV95cUxQOEwwSGFxdTFVVGhVc0Zyd0NweHc3eUNnM09xLW1ITXV0cGZGNms4LUQ1V004Zmdib3pNQXpjQlFSQlJaR3MwMXQ1dHBQcURYTVd0ZGU0Nm8ySjRkS29RYUFfd1lZVjR3MVNJLTk0VThWZFBGOVRheVh4T2NxRnVabllpY3Z3OEpXRzB4OFNUWGc5UWNyc3gwa2Z1WFVNZUdVWXZUbV9iVE5YV2JWaGNSdWlmVjBERktYa0pNNjBIc2dFTEh5NlVEdVZtcmJJZHd1cEFYc1lxeF9BQ1HSAWJBVV95cUxORk1Wam0yX2VKVHRYR1dsaHZ2N09xS1BJNmF6SlRNQnBrQmJoOHVTQThEU0pWalE0NnRMNWdVM3lUMVV0NEsyb0VaZTVvaC1JSGpxZGZpZEJ4ZVdQWnhDTlB1UQ%3Foc%3D5"
     },
     {
       "date": "2026-12-10",
