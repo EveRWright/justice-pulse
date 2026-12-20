@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "note": "Newest first. Durable catalog in archive/captures.jsonl. archive_url points at Wayback.",
   "items": [
     {
@@ -141,6 +141,20 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMivgFBVV95cUxQNGhWd3pqOGdlS0NCdkZaTnR2alEtWERrRmx4OVJEOFU0cHF5Zmxjc05zcHRfZ0J6ZjJaX3NCUTVJcnRud09oclBrS21BQ0tvajI1a21fWWpVaGhPd0p6VXhEU1ZTTUc4aVZDU3d5WDN0UW5XSzZTY0FLRXVSbVp0ZFRvczJtemtyZFRJSlFnTDExXzJIcnNnNS1QaTZieE00UnBOU3JMR0Z6VkFHU292NU1fdC1zTWVfQmFUeW1n%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth - San Antonio Express-News",
+      "source": "San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUlFQWpKaWRmUmlFUEI2cHZiMFBhVGRyLW44V2JHS2RiX2RKc1V0UXZBRDl4Z0VpSmtRZWZlejZmWWFVRkt0Q0wtQ19LdTRWNmFNdTJpN2lHSk5xOGZGOVNhRGdlV1NJMnFMQktyazVhUDNqZGNQZHBMY2xfV1VuVG5SdmU3TjdQOEtFVE9qNmRCdmFCdzdoTFRwSERfYjVnMWQ0?oc=5",
+      "summary": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth San Antonio Express-News",
+      "area": "Appellate",
+      "county": "Bexar",
+      "region": "San Antonio",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiowFBVV95cUxOWUlFQWpKaWRmUmlFUEI2cHZiMFBhVGRyLW44V2JHS2RiX2RKc1V0UXZBRDl4Z0VpSmtRZWZlejZmWWFVRkt0Q0wtQ19LdTRWNmFNdTJpN2lHSk5xOGZGOVNhRGdlV1NJMnFMQktyazVhUDNqZGNQZHBMY2xfV1VuVG5SdmU3TjdQOEtFVE9qNmRCdmFCdzdoTFRwSERfYjVnMWQ0%3Foc%3D5"
     },
     {
       "date": "2026-12-18",
@@ -911,6 +925,20 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMipwFBVV95cUxQRWRvZTIzUWxZVFJnUE5hX18xNmEwQ0U4anJobkJlQnJvZlpVeGNsTXVBZjZGT1V2TVdobmhRMk5tdjlrei00ZS1hakdlQUc1bkdwYnZ0WVhiOWNaRHBXVEhKLWFSLWEzbHhPNVF3QmR6eVdMRUQ2NHJqZXo5YmtHZjdVSC0wdWhCcEtPaHJqOVdDRE5BM1RoSGpSck1CQWxLbWhaeVRuRQ%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "ABA Defends Judicial Ratings After Texas Nominee Uproar",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMTlrS1FvanZEVjF3dTA2WnR4LS0xZUdjMTJVZDg1MUE3anhYMlY1LXhzTU5oV0hhazBOWGZBRXlPcExnWmY0U0dkb1V0MUpqekRycFRDVVBJZFFhejRBR0gzclc3SVBiUU9rM3dtNWFTaWVVblNtbC1pWTltRnVGLXg4ckdBbEV1bzNjbzlWcXpPSDFIMW5QTUtMRdIBVkFVX3lxTFB0Z1hPdXI5NGxXOU9fanNiMWJBemlIbThLZVo5TThGNFYwcGhCRWZGMXFPM1FYellqazVtN1QtdTRjRFE5ZTlVb0RDSS1DekN2NmV4UWFB?oc=5",
+      "summary": "ABA Defends Judicial Ratings After Texas Nominee Uproar Law360",
+      "area": "Courts",
+      "county": "Statewide",
+      "region": "Statewide",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMimwFBVV95cUxPMTlrS1FvanZEVjF3dTA2WnR4LS0xZUdjMTJVZDg1MUE3anhYMlY1LXhzTU5oV0hhazBOWGZBRXlPcExnWmY0U0dkb1V0MUpqekRycFRDVVBJZFFhejRBR0gzclc3SVBiUU9rM3dtNWFTaWVVblNtbC1pWTltRnVGLXg4ckdBbEV1bzNjbzlWcXpPSDFIMW5QTUtMRdIBVkFVX3lxTFB0Z1hPdXI5NGxXOU9fanNiMWJBemlIbThLZVo5TThGNFYwcGhCRWZGMXFPM1FYellqazVtN1QtdTRjRFE5ZTlVb0RDSS1DekN2NmV4UWFB%3Foc%3D5"
     },
     {
       "date": "2026-12-17",
