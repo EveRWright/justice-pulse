@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Newest first. Durable catalog in archive/captures.jsonl. archive_url points at Wayback.",
   "items": [
     {
@@ -57,6 +57,20 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMiqgFBVV95cUxQMDFKYmpmNGlLN1QxT3BXTk1YMDJIWkdBcGdsenNadjA5WDdKM2xTcjEtYW14MFhzNzBNMUtFdl9KODdoS1ZhVkRwb05WZkl4Sld0Q2FRd0F6R0FWeHl1WmdLZDAtcU9yeU9FQ0xSdUtYdlhidXBGZHlmUHo5b0lpcUtkcU9nYmFjM0tlc2NKaGRiVktJbnctYzhEZ3N3aVp3dGxHZG14NnNKdw%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A Texas Boy in Foster Care Since 2020 Thought He Was Headed to a Routine Court Visit. The Judge Told Him His Foster Parents Want to Adopt Him",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYkZmVzJncFhXaUR4ZVFmd19OSkVwczVVMU9Xc1hZWmpPc2RTcjBWR1drcmJfazdrYXZ4TzhPcTZ3eXJjUmMzczJvM2tHWUJxUDhZYldBeUJJTzZaWU1yWWFoQm53Zmx6V0pyR2RoUzZVRm94Ym5yOWNWSVVtRFA3Zzg3TEtIRFhLaVIxYmNpSjNxSm5ZQ1pSMkJpZjJsZ01fX2h4YUI5cEZsamliSnRxcXNxeHFIZmNTREhVSTJaelFDSHNvckh4QW1lLUEwVExkTmZXUXQ0UGJqQW1wc19DWGxRTHVBRjcwVVRDdEJ3OHAtNVZHR0M4aGhoWEE1N21kRkF4d3hWNlJqSWRjTHhjYnl4U3Nwc2hhdzcwRllfSUZNSHMydlVMZVZ1eTlOdw?oc=5",
+      "summary": "A Texas Boy in Foster Care Since 2020 Thought He Was Headed to a Routine Court Visit. The Judge Told Him His Foster Parents Want to Adopt Him NewsBreak: Local News & Alerts",
+      "area": "Courts",
+      "county": "Statewide",
+      "region": "Statewide",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMirgJBVV95cUxPYkZmVzJncFhXaUR4ZVFmd19OSkVwczVVMU9Xc1hZWmpPc2RTcjBWR1drcmJfazdrYXZ4TzhPcTZ3eXJjUmMzczJvM2tHWUJxUDhZYldBeUJJTzZaWU1yWWFoQm53Zmx6V0pyR2RoUzZVRm94Ym5yOWNWSVVtRFA3Zzg3TEtIRFhLaVIxYmNpSjNxSm5ZQ1pSMkJpZjJsZ01fX2h4YUI5cEZsamliSnRxcXNxeHFIZmNTREhVSTJaelFDSHNvckh4QW1lLUEwVExkTmZXUXQ0UGJqQW1wc19DWGxRTHVBRjcwVVRDdEJ3OHAtNVZHR0M4aGhoWEE1N21kRkF4d3hWNlJqSWRjTHhjYnl4U3Nwc2hhdzcwRllfSUZNSHMydlVMZVZ1eTlOdw%3Foc%3D5"
     },
     {
       "date": "2026-12-23",
@@ -337,6 +351,20 @@
       "kind": "news",
       "quality": "Published reporting via public news wire",
       "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMi4AFBVV95cUxPeklvNDFHZ0RQUjV6QWd3MGZuTDNTcjc5R2pJMFBZYk9LdlBwb2xmLVVtNmpXM1NNY2g3SnlWV3gzTlJtd00zajhsV25QMy1JVXJEMkZyZnBTZEw5aWdtNkVfMTFnRE1CMmh3cFBEcVdUcWJjVE1uNTduMzRfM2tIWWduSVJ2VnBwdWV5aVBFLVdHSHpaODVSaTJhcy03TDh0UGdVUmZNTjN4em5QakE2VFpydUQwZkNQV1ExUW1KS2h0WUdlalNNcFNCNVhiekFhUzlrMktQeGJmUjg3cFlsZQ%3Foc%3D5"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "San Antonio-area judge reprimanded for repeated sexual comments toward staff - San Antonio Express-News",
+      "source": "San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0R6eFJic1doeV95MzlNM3JVeWFaUEVjRWN1Wk5NLXRMdGZWb1MyalpsYlJoSlBYc01HbWhUTUEyWDNCN2dtZnJENlBNMEdRSFJmaGthMGk2RzU5WGdLVzZqS0hKM0c1VE1fRm0ybDBvYTg2SEhBNDlsRFIzTEJlblhWSFR0WlJFVnhSTkFUWm1Pc2pVSWVWc2VjTzU?oc=5",
+      "summary": "San Antonio-area judge reprimanded for repeated sexual comments toward staff San Antonio Express-News",
+      "area": "SCJC",
+      "county": "Bexar",
+      "region": "San Antonio",
+      "status": "confirmed",
+      "kind": "news",
+      "quality": "Published reporting via public news wire",
+      "archive_url": "https://web.archive.org/web/https%3A%2F%2Fnews.google.com%2Frss%2Farticles%2FCBMinAFBVV95cUxQX0R6eFJic1doeV95MzlNM3JVeWFaUEVjRWN1Wk5NLXRMdGZWb1MyalpsYlJoSlBYc01HbWhUTUEyWDNCN2dtZnJENlBNMEdRSFJmaGthMGk2RzU5WGdLVzZqS0hKM0c1VE1fRm0ybDBvYTg2SEhBNDlsRFIzTEJlblhWSFR0WlJFVnhSTkFUWm1Pc2pVSWVWc2VjTzU%3Foc%3D5"
     },
     {
       "date": "2026-12-22",
